@@ -19,14 +19,20 @@ da5639f7298b        gcr.io/severson-kubernetes-intro/hello-node:v1   "/bin/sh -c
 ```
 
 ## SSH into Docker Container
+
 ```bash
 docker exec -it <mycontainer> bash
 ```
 
-#### Example
+##### Example
 ```bash
 KubernetesIntro$ docker exec -it big_spence bash
 
 root@da5639f7298b:/opt/hello-node# 
 ```
 
+## Start the Docker Daemon
+
+```bash
+eval "$(docker-machine env default)"
+```
