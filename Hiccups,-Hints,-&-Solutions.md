@@ -68,4 +68,4 @@ What I ended up editing my hosts file via the [Gas Mask](http://clockwise.ee/) s
 
 [[https://github.com/DerekSeverson/severson-kubernetes-intro/blob/master/docs/images/gasmask.png]]
 
-(See Stack Overflow Answer Used)[http://stackoverflow.com/questions/27191815/cant-access-containers-web-server-from-host-what-am-i-doing-wrong]
+[See Stack Overflow Answer Used](http://stackoverflow.com/questions/27191815/cant-access-containers-web-server-from-host-what-am-i-doing-wrong)
