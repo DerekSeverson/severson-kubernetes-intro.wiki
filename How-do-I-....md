@@ -36,3 +36,9 @@ root@da5639f7298b:/opt/hello-node#
 ```bash
 eval "$(docker-machine env default)"
 ```
+
+## IP Address of Docker Container
+
+```bash
+docker-machine ip default
+```
