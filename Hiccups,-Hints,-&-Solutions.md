@@ -35,6 +35,7 @@ alias DockerDaemon='eval "$(docker-machine env default)"'
 DockerDaemon
 ```
 
+[See Stack Overflow Answer Used](http://stackoverflow.com/questions/21871479/docker-cant-connect-to-docker-daemon)
 
 
 ## localhost:8080 is not showing anything
@@ -43,3 +44,26 @@ After successfully running through the dockerfile tutorial, the localhost port 8
 
 [[https://github.com/DerekSeverson/severson-kubernetes-intro/blob/master/docs/images/kubernetes_dockerfile_instructions.png]]
 
+Well, docker does not use localhost's IP (127.0.0.1), mine was 192.168.99.100.  You can find out what IP docker is using by running: 
+
+
+`docker-machine ls`
+
+**--OR--**
+
+`docker-machine ip default`
+
+**Resulting Outputs**
+
+```
+KubernetesIntro$ docker-machine ls
+NAME      ACTIVE   DRIVER       STATE     URL                         SWARM   DOCKER    ERRORS
+default   *        virtualbox   Running   tcp://192.168.99.100:2376           v1.10.1   
+
+KubernetesIntro$ docker-machine ip default
+192.168.99.100
+```
+
+What I ended up editing my hosts file via the [Gas Mask](http://clockwise.ee/) so I could just go to `http://docker.dev:8080` from within my browser. See screenshot. 
+
+[[https://github.com/DerekSeverson/severson-kubernetes-intro/blob/master/docs/images/gasmask.png]]
