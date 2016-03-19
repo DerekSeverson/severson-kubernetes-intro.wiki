@@ -67,3 +67,5 @@ KubernetesIntro$ docker-machine ip default
 What I ended up editing my hosts file via the [Gas Mask](http://clockwise.ee/) so I could just go to `http://docker.dev:8080` from within my browser. See screenshot. 
 
 [[https://github.com/DerekSeverson/severson-kubernetes-intro/blob/master/docs/images/gasmask.png]]
+
+(See Stack Overflow Answer Used)[http://stackoverflow.com/questions/27191815/cant-access-containers-web-server-from-host-what-am-i-doing-wrong]
