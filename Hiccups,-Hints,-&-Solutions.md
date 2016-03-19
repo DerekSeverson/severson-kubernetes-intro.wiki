@@ -7,26 +7,28 @@
 
 When following the instructions of setting up the `dockerfile` and running this command:
 
-`
+```bash
 docker build -t gcr.io/PROJECT_ID/hello-node:v1 .
-`
+```
 
 I would receive an error message ...
 
-`Can't connect to docker daemon. Is 'docker -d' running on this host?`
+```
+Can't connect to docker daemon. Is 'docker -d' running on this host?
+```
 
 
 #### Solution
 
 Start the Docker Daemon via Terminal:
 
-`
+```bash
 eval "$(docker-machine env default)"
-`
+```
 
 or better yet, start the docker daemon every time you open your terminal by calling it in your terminal profile file located at `~./profile`.
 
-```
+```bash
 # Start Docker Daemon Alias
 alias DockerDaemon='eval "$(docker-machine env default)"'
 
@@ -46,20 +48,27 @@ After successfully running through the dockerfile tutorial, the localhost port 8
 Well, docker does not use localhost's IP (127.0.0.1), mine was 192.168.99.100.  You can find out what IP docker is using by running: 
 
 
-`docker-machine ls`
+```bash
+docker-machine ls
+```
 
 **--OR--**
 
-`docker-machine ip default`
+```
+docker-machine ip default
+```
 
 **Resulting Outputs**
 
-```
+```bash
 KubernetesIntro$ docker-machine ls
+
 NAME      ACTIVE   DRIVER       STATE     URL                         SWARM   DOCKER    ERRORS
 default   *        virtualbox   Running   tcp://192.168.99.100:2376           v1.10.1   
 
+
 KubernetesIntro$ docker-machine ip default
+
 192.168.99.100
 ```
 
