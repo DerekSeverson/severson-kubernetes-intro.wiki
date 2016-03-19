@@ -1,6 +1,46 @@
 # Hiccups, Hints, & Solutions
 
-> Below is a play-by-play wiki documenting the hiccups and solutions I found along the way when running through the [Kubernetes](http://kubernetes.io) "hello-node" introduction [tutorial](http://kubernetes.io/docs/hellonode/). 
+> Below is a play-by-play wiki documenting the hiccups, hints, and solutions I found along the way when running through the [Kubernetes](http://kubernetes.io) **hello-node** introduction [tutorial](http://kubernetes.io/docs/hellonode/). 
+
+
+
+## Cannot connect to Docker Daemon
+
+When following the instructions of setting up the `dockerfile` and running this command:
+
+`
+docker build -t gcr.io/PROJECT_ID/hello-node:v1 .
+`
+
+I would receive an error message ...
+
+`Can't connect to docker daemon. Is 'docker -d' running on this host?`
+
+
+#### Solution
+
+Start the Docker Daemon via Terminal:
+
+`
+eval "$(docker-machine env default)"
+`
+
+or better yet, start the docker daemon every time you open your terminal by calling it in your terminal profile file located at `~./profile`.
+
+```
+# Start Docker Daemon Alias
+alias DockerDaemon='eval "$(docker-machine env default)"'
+
+# Actually Start the Docker Daemon
+DockerDaemon
+```
+
+
+
+## localhost:8080 is not showing anything
+
+After successfully running through the dockerfile tutorial, the localhost port 8080 was not showing anything.
+
 
 
 
