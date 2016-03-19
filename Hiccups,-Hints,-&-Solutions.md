@@ -41,6 +41,5 @@ DockerDaemon
 
 After successfully running through the dockerfile tutorial, the localhost port 8080 was not showing anything.
 
-
-
+[[https://github.com/DerekSeverson/severson-kubernetes-intro/blob/master/docs/images/kubernetes_dockerfile_instructions.png]]
 
