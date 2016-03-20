@@ -19,3 +19,7 @@ I installed google-cloud-sdk in a hidden folder `~/.google-cloud-sdk` in my user
 Make sure you run `gcloud init` _within the root of your project!_  It'll ask you what region/zone your want to push to (see **Region and Zones** section above).  
 
 They also ask if you want to use Google's source hosting. I picked 'no' due to using github right now. 
+
+## Setup kubectrl
+
+https://cloud.google.com/container-engine/docs/before-you-begin#optional_set_gcloud_defaults
